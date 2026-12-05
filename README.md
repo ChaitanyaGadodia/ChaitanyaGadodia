@@ -41,14 +41,6 @@ I operate like a founding engineer — scope the problem, build the whole thing 
 - **ZebPay (Tech Lead)** — Led 11 engineers on an exchange processing $100M+/day; owned the shared design system and frontend architecture.
 - **TaxNodes (Founding Engineer)** — Built core product end to end through a $1.6M seed round.
 
-### Open source
-
-| Project | What it is |
-| --- | --- |
-| **[next-typescript-emotion-eslint-prettier](https://github.com/ChaitanyaGadodia/next-typescript-emotion-eslint-prettier)** | Production-ready Next.js + TypeScript starter with Emotion, ESLint and Prettier |
-| **[svelte-init](https://github.com/ChaitanyaGadodia/svelte-init)** | Svelte + TypeScript + GraphQL project starter |
-| **[express-pg](https://github.com/ChaitanyaGadodia/express-pg)** | Minimal Express + PostgreSQL service scaffold |
-
 ### Writing
 
 - [What a 90M-DAU frontend actually looks like](https://chaitanyagadodia.github.io/writing/what-a-90m-dau-frontend-looks-like/)
