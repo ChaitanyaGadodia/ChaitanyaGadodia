@@ -6,13 +6,14 @@
 
 <p align="center">
   <a href="https://chaitanyagadodia.github.io/">Website</a> ·
+  <a href="https://chaitanyagadodia.github.io/writing/">Writing</a> ·
   <a href="https://twitter.com/chaitanya_73">X / Twitter</a> ·
   <a href="mailto:chaitanya.gadodia01@gmail.com">Email</a>
 </p>
 
 ---
 
-I build and ship products from zero to one: frontend, backend, infra, and the AI layer in between. Currently **Frontend at Wayground**; previously engineering at **Zebpay** and **Anarock**, and ML at **HERE Maps**.
+I build and ship products from zero to one: frontend, backend, infra, and the AI layer in between. Currently building at **Lyric**; previously **Wayground**, **ZebPay**, and **TaxNodes**, with ML at **HERE Maps**.
 
 I operate like a founding engineer — scope the problem, build the whole thing end to end, ship it, then measure what actually moves the needle.
 
@@ -35,16 +36,23 @@ I operate like a founding engineer — scope the problem, build the whole thing 
 
 ### Selected work
 
+- **Lyric** — Full-stack across an AI-native supply-chain platform and its MCP integrations; built a spreadsheet engine that diffs across 1M+ cells, plus GraphQL and a design system.
+- **Wayground (90M+ DAU)** — Hardened a large-scale frontend: split a 300-route monolith into independently deployable pieces and cut P99 latency from ~5.2s to ~1s.
+- **ZebPay (Tech Lead)** — Led 11 engineers on an exchange processing $100M+/day; owned the shared design system and frontend architecture.
+- **TaxNodes (Founding Engineer)** — Built core product end to end through a $1.6M seed round.
+
+### Open source
+
 | Project | What it is |
 | --- | --- |
 | **[next-typescript-emotion-eslint-prettier](https://github.com/ChaitanyaGadodia/next-typescript-emotion-eslint-prettier)** | Production-ready Next.js + TypeScript starter with Emotion, ESLint and Prettier |
 | **[svelte-init](https://github.com/ChaitanyaGadodia/svelte-init)** | Svelte + TypeScript + GraphQL project starter |
 | **[express-pg](https://github.com/ChaitanyaGadodia/express-pg)** | Minimal Express + PostgreSQL service scaffold |
-| **[blog](https://github.com/ChaitanyaGadodia/blog)** | Personal writing and notes |
 
 ### Writing
 
-- [chaitanyagadodia.github.io](https://chaitanyagadodia.github.io/)
-- Notes on building products, AI, and the craft of shipping.
+- [What a 90M-DAU frontend actually looks like](https://chaitanyagadodia.github.io/writing/what-a-90m-dau-frontend-looks-like/)
+- [Microfrontends without the conference talk](https://chaitanyagadodia.github.io/writing/microfrontends-without-the-conference-talk/)
+- [Making CI 25% faster](https://chaitanyagadodia.github.io/writing/making-ci-25-percent-faster/)
 
 <p align="center"><i>Open to building ambitious things — reach out.</i></p>
